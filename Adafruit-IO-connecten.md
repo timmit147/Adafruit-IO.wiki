@@ -28,6 +28,8 @@ Ga naar de arduino File > Examples > Adafruit IO Arduino > Adafruitio_14_neopixe
 
 Verander in de code : #define PIXEL_PIN 5  naar #define PIXEL_PIN D5
 
+ga naar de config file en verander de wifi sdd en wachtwoord naar je eigen wifi en klik op start.
+
 ## Fouten 
 Ik begreep eerst niet dat de Baud rate per programa anders kan zijn en dat ik deze dan elke keer moet aanpassen.
 https://www.youtube.com/watch?v=4Z8f5MyS_EY
