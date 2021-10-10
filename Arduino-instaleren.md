@@ -38,6 +38,8 @@ Open de arduino software en ga naar Sketch > Include library > Mannage libraries
 
 Een nieuw venster moet dan openen van de library manager hier type je dan in het zoekveld Adafruit Neopixel. Zoek in de lijst en klik vervolgens op instaleren > install all.
 
+![image](https://user-images.githubusercontent.com/29665951/136687786-ef39ab39-7d8a-42c2-8b74-2e20cda58217.png)
+
 Wanneer je de libary heb gedownload kan je een test script laden. Ga naar File > Examples > Adafruit NeoPixel > strandtest. Belangerijk om te weten als je de led verlichting gebruikt moet je in de code altijd de LED_PIN aanpassen naar de pin die je in de arduino heb geplaatst (D5). Klik vervolgens op uploaden en de ledstrip zou van kleur moeten veranderen.
 
 https://www.youtube.com/watch?v=9hJyyUTflXA
