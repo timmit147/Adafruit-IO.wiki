@@ -26,9 +26,19 @@ Aan de rechter kant kan je een nieuw blok aanmaken kies hierbij color picker en 
 
 Ga naar de arduino File > Examples > Adafruit IO Arduino > Adafruitio_14_neopixel
 
-Verander in de code : #define PIXEL_PIN 5  naar #define PIXEL_PIN D5
+Verander in de code: 
+PIXEL_PIN 5 naar D5
 
-ga naar de config file en verander de wifi sdd en wachtwoord naar je eigen wifi en klik op start.
+Verander in de config:
+IO-USERNAME naar "io.adafruit.com username"
+IO-KEY naar "io.adafruit.com key" 
+
+WIFI_SSID "Wifi naam"
+WIFI_PASS "wifi wachtwoord"
+
+Upload daarna je code naar de arduino.
+
+Wanneer het werkt zou je in je Serial Monitor moeten zien dat die verbonden is met de website.
 
 ## Fouten 
 Ik begreep eerst niet dat de Baud rate per programa anders kan zijn en dat ik deze dan elke keer moet aanpassen.
