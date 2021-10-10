@@ -27,6 +27,16 @@ Connect daarna de arduino aan de computer en upload je code.
 
 ![Web 1920 – 9](https://user-images.githubusercontent.com/29665951/136686528-b7c93de2-8cdb-4c1b-a002-b9e73e0f1c60.jpg)
 
+## Testen arduino
+Ga naar de arduino software en klik op file > examples > 01.Basics > Blink. Upload deze code naar de arduino wanneer er een lapje knippert op het board weet je dat de arduino werkt.
+
+## Testen led
+
+
+Wanneer je de libary heb gedownload kan je een test script laden. Ga naar File > Examples > Adafruit NeoPixel > strandtest. Belangerijk om te weten als je de led verlichting gebruikt moet je in de code altijd de LED_PIN aanpassen naar de pin die je in de arduino heb geplaatst (D5). Klik vervolgens op uploaden en de ledstrip zou van kleur moeten veranderen.
+
+https://www.youtube.com/watch?v=9hJyyUTflXA
+
 ## Fouten
 
 Een probleem dat ik had was dat mijn ledstrip niet werkten en je dit ook niet terug kon zien in de fout melding. De oplossing die ik heb gevonden is dat ik de ledstrip heb geleend van iemand uit mijn klas en daarna heb vervangen voor een nieuwe.
