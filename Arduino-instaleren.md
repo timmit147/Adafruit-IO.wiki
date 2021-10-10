@@ -13,7 +13,7 @@
 
 ## Aansluiten arduino
 
-Om de ledstrip te gebruiken moet je de verbindingsdraden vast lijmen aan de ledstrip. Het maakt niet uit welke kleur de verbindingsdraden zijn gelijmt. Wanneer de verbindingsdraden vast zitten aan de ledstrip kan je deze koppelen aan de arduino. 
+Om de ledstrip te gebruiken moet je de verbindingsdraden vast lijmen aan de ledstrip. Het maakt niet uit welke kleur de verbindingsdraden zijn gelijmt. Wanneer de verbindingsdraden vast zitten aan de ledstrip kan je deze koppelen aan de arduino. Het maakt niet uit hoe je de verbindingsdraden in de arduino klikt alle kanten werkt.
 
 ledstrip = arduino
 
