@@ -53,3 +53,8 @@ https://www.youtube.com/watch?v=4Z8f5MyS_EY
 
 ![image](https://user-images.githubusercontent.com/29665951/136686946-8063b42a-a919-4fb9-8327-4645242d5aab.png)
 
+Een andere fout die ik maakten was dat ik in de code niet had aangegeven wat de io.feed naam was. Waneer je dit wil aanpassen ga dan naar https://io.adafruit.com/timmit147/dashboards en selecteer in het menu feeds en de feed die je wil aanpassen. Klik daarna aan de rechter kant op Feed info en daar zie je dan de key van de feed. Je kan key naam kopieeren en deze en plaatsten in je code.
+
+![image](https://user-images.githubusercontent.com/29665951/136688489-985bcf6a-f9cf-4227-87bb-584ca6d403ec.png)
+
+
