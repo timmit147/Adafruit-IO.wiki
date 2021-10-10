@@ -33,3 +33,6 @@ ga naar de config file en verander de wifi sdd en wachtwoord naar je eigen wifi 
 ## Fouten 
 Ik begreep eerst niet dat de Baud rate per programa anders kan zijn en dat ik deze dan elke keer moet aanpassen.
 https://www.youtube.com/watch?v=4Z8f5MyS_EY
+
+![image](https://user-images.githubusercontent.com/29665951/136686946-8063b42a-a919-4fb9-8327-4645242d5aab.png)
+
