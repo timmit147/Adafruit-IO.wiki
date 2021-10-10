@@ -30,10 +30,13 @@ Verander in de code:
 PIXEL_PIN 5 naar D5
 
 Verander in de config:
+
 IO-USERNAME naar "io.adafruit.com username"
+
 IO-KEY naar "io.adafruit.com key" 
 
 WIFI_SSID "Wifi naam"
+
 WIFI_PASS "wifi wachtwoord"
 
 Upload daarna je code naar de arduino.
