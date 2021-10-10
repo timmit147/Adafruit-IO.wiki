@@ -28,6 +28,7 @@ Ga naar de arduino File > Examples > Adafruit IO Arduino > Adafruitio_14_neopixe
 
 Verander in de code: 
 PIXEL_PIN 5 naar D5
+io.feed naar "io.adafruit.com feed naam"
 
 Verander in de config:
 
@@ -39,9 +40,12 @@ WIFI_SSID "Wifi naam"
 
 WIFI_PASS "wifi wachtwoord"
 
+
 Upload daarna je code naar de arduino.
 
 Wanneer het werkt zou je in je Serial Monitor moeten zien dat die verbonden is met de website.
+
+![image](https://user-images.githubusercontent.com/29665951/136688158-f0c12f67-49fc-462c-a5e0-dfff71263d70.png)
 
 ## Fouten 
 Ik begreep eerst niet dat de Baud rate per programa anders kan zijn en dat ik deze dan elke keer moet aanpassen.
