@@ -13,3 +13,18 @@
 
 ## Aansluiten arduino
 
+Om de ledstrip te gebruiken moet je de verbindingsdraden vast lijmen aan de ledstrip. Het maakt niet uit welke kleur de verbindingsdraden zijn gelijmt. Wanneer de verbindingsdraden vast zitten aan de ledstrip kan je deze koppelen aan de arduino. 
+
+ledstrip = arduino
+
++5v = 3v3 
+
+Din = D5 (je kan hier een keuze maken tussen D0 tot D10 als je dat maar in je code aangeeft)
+
+GND = GND
+
+Connect daarna de arduino aan de computer en upload je code.
+
+![Web 1920 – 9](https://user-images.githubusercontent.com/29665951/136686528-b7c93de2-8cdb-4c1b-a002-b9e73e0f1c60.jpg)
+
+
